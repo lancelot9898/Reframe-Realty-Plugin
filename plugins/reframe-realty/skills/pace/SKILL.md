@@ -60,7 +60,7 @@ On a quiet day, the morning message gets one past client to check in on, with th
 **What.** A check-in on how they are, not on whether they need anything. Draft it in the agent's voice, under 60 words for a text, under 120 for an email:
 
 - Open with the house or the move by name, then one real question about them: how are you feeling about the place, how's the neighborhood treating you, have you met anyone yet, how was the first month.
-- Nothing else. No "if you need anything", no market update, no home value, no referral ask, no review ask, no "just checking in". The whole point is that nothing is being asked.
+- Nothing else. No "if you need anything", no market update, no home value, no referral ask, no review ask, no "just checking in". The whole point is that nothing is being asked. This holds for this note only. The workflow leads: its own steps after closing (asking whether anyone they know could use our help, the home value updates, the review invitation) still happen on the workflow's dates, as their own messages, never folded into this one.
 - For a client the agent has noted as over 65, or who moved alone: this is the welfare check. The questions are "How are you feeling about things?", "Have you made any new friends?", "Have you met any interesting people?" Never "did you get everything unpacked."
 - A text if they texted with the agent during the deal (the Texts folder shows it); otherwise an email. A text is copy-ready after the morning message, the way the today skill does it. An email is a draft in Gmail or Outlook, the way the today skill does it. Never sent.
 
