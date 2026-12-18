@@ -6,6 +6,7 @@ Nothing here sends anything, and nothing here writes to reZEN. It reads, it draf
 
 ## Install it once, about ten minutes
 
+0. If you added Reframe Realty before 18 December: click Plugins, open Reframe Realty, click the three dots, then Remove. Your deals and memory stay.
 1. In the Claude desktop app, click Plugins in the left sidebar. (On an older app it says Customize. Same place.) Click **Add** at the top right, then **Add marketplace**, then **Add from a repository**. Copy this line and paste it in: `lancelot9898/Reframe-Realty-Plugin`. Leave Sync automatically on and click **Sync**. Then search **Reframe Realty** and click **Add**.
 2. In reZEN, click your photo at the bottom left, then **Security Settings**, then **Generate Key**. Give the key a name, turn on read-only, and save. Copy it.
 3. [Download rezen-reader.mcpb](https://github.com/lancelot9898/Reframe-Lab-Plugin/releases/latest/download/rezen-reader.mcpb). It's also on the [release page](https://github.com/lancelot9898/Reframe-Lab-Plugin/releases/latest), under **Assets**. Double-click it and Claude asks for the key. Paste it. It stays in your computer's own password store (Keychain on a Mac, Credential Manager on Windows), not in a file, and nobody else, Lance included, can see it or your deals through it.

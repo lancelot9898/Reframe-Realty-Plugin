@@ -1,6 +1,6 @@
 ---
 name: check-in
-description: The flight plan's five client check-ins for a real estate agent's chief of staff: before the listing goes live or the search starts, at the accepted offer, before closing, after closing, and at the yearly check-in. At each one, Claude runs a short quality check for the agent, pre-filled from reZEN, email, texts and the calendar, each item naming the role it serves (consultant, advisor, advocate, educator), then drafts the client's plain update on where things stand, what's next and the work done for them, never showing a step that didn't happen. Use when the agent says "client check-in", "run the client check-in on the Johnsons", "pre-launch check", "we go live tomorrow", "pre-closing check", "closing is Friday, what did I miss", "after-closing check", "yearly check-in for the Parkers", "flight plan", "where are we on the flight plan", or types /check-in followed by a client or an address. The morning message says when a deal has reached one. Read-only in reZEN. Drafts only. Never sends.
+description: The flight plan's five client check-ins for a real estate agent's chief of staff: before the listing goes live or the search starts, at the accepted offer, before closing, after closing, and once a year. At each one, Claude runs a short quality check for the agent, pre-filled from reZEN, email, texts and the calendar, each item naming the role it serves, then drafts the client's plain update on where things stand, what's next and the work done, never showing a step that didn't happen. Use when the agent says "client check-in", "checkpoint", "run the client check-in on the Johnsons", "pre-launch check", "we go live tomorrow", "pre-closing check", "closing is Friday, what did I miss", "after-closing check", "yearly check-in for the Parkers", "flight plan", or types /check-in and a client or an address. Not for a short note to a past client or one who's gone quiet ("a check-in text for", "draft a check-in to", "who should I check in on"). Read-only in reZEN. Drafts only. Never sends.
 ---
 
 # Client check-in: a few moments that matter, not a long checklist
@@ -34,7 +34,7 @@ Take the client or address from the request and find the deal the way the deal s
 
 - If they named it ("pre-closing check"), use that one.
 - Otherwise, from the dates: no contract yet and a listing or buyer agreement signed, client check-in 1; accepted inside 14 days, client check-in 2; closing inside 10 business days, client check-in 3; closed inside 30 days, client check-in 4; a home anniversary inside 30 days, client check-in 5. If two fit, ask which. Before the agreement is signed there's no client check-in to run yet; the new-client skill carries the stretch up to client check-in 1.
-- Memory holds which client check-ins this deal has passed ("Johnsons, 14 Oak Lane: client check-in 2 passed 2026-11-26"). Lines saved before 2026-12-18 say "checkpoint" where these say "client check-in". They mean the same thing: read them as passed or flagged, and never run one again because of the old word. Never run one the deal already passed unless the agent asks.
+- Memory holds which client check-ins this deal has passed ("Johnsons, 14 Oak Lane: client check-in 2 passed 2026-11-26"). Older lines, and lines the morning message saved, may say "checkpoint" where these say "client check-in". They mean the same thing: read them as passed or flagged, and never run one again because of the old word. Never run one the deal already passed unless the agent asks.
 
 ## 3. Gather
 
@@ -50,7 +50,7 @@ Each item shows its role in brackets. Keep the agent's version short: one line p
 
 1. Every owner has signed the listing agreement, and it's in reZEN. [Advocate]
 2. Disclosures and the agency acknowledgment are collected; lead-based paint if built before 1978. [Advocate]
-3. The seller agreed the list price, saw the comparable sales it rests on, and knows the client check-in where you'll talk price again if showings are thin. [Advisor]
+3. The seller agreed the list price, saw the comparable sales it rests on, and knows the point where you'll talk price again if showings are thin. [Advisor]
 4. Photos are done and you've approved them; the home is ready for the first showing. [Consultant]
 5. The MLS entry is proofread: address, price, remarks, showing instructions, lockbox. [Educator]
 6. The sign is ordered or up, and the lockbox is set. [Consultant]

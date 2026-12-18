@@ -55,12 +55,12 @@ On a **Friday** in a busy week, the Friday scoreboard ends with one line: "Heavy
 
 On a quiet day, the morning message gets one past client to check in on, with the note drafted, and nothing else from this skill.
 
-**Who.** Someone the agent closed with in the last 6 months. Sources: My People (Stage past client, with a Home anniversary or closing in the last 6 months), memory (closings and client check-in 4 passed), the closed deals the reZEN reader returns. One a day, nearest closing first, then rotate; nobody twice within 30 days; skip anyone the agent said to leave alone, and anyone with a complaint or dispute on file. On the first quiet day of a stretch, list the whole six-month group in one line so they can see the shape: "[N] people closed with you since June."
+**Who.** Someone the agent closed with in the last 6 months. Sources: My People (Stage past client, with a Home anniversary or closing in the last 6 months), memory (closings and client check-in 4 passed, or "checkpoint 4 passed" in an older line), the closed deals the reZEN reader returns. One a day, nearest closing first, then rotate; nobody twice within 30 days; skip anyone the agent said to leave alone, and anyone with a complaint or dispute on file. On the first quiet day of a stretch, list the whole six-month group in one line so they can see the shape: "[N] people closed with you since June."
 
 **What.** A check-in on how they are, not on whether they need anything. Draft it in the agent's voice, under 60 words for a text, under 120 for an email:
 
 - Open with the house or the move by name, then one real question about them: how are you feeling about the place, how's the neighborhood treating you, have you met anyone yet, how was the first month.
-- Nothing else. No "if you need anything", no market update, no home value, no referral ask, no review ask, no "just checking in". The whole point is that nothing is being asked. This holds for this note only. The workflow leads: its own steps after closing (asking whether anyone they know could use our help, the home value updates, the review invitation) still happen on the workflow's dates, as their own messages, never folded into this one.
+- Nothing else. No "if you need anything", no market update, no home value, no referral ask, no review ask, no "just checking in". The whole point is that nothing is being asked. This holds for this note only. The team's step-by-step workflow (the deal skill's step reference) leads: its own steps after closing (the review invitation at 14 days, asking whether anyone they know could use our help at 28 days, the home value updates) still happen on the workflow's dates, busy stretch or not, as their own messages, never folded into this one. Skip anyone who has one of those steps due within 7 days either way, and take the next person.
 - For a client the agent has noted as over 65, or who moved alone: this is the welfare check. The questions are "How are you feeling about things?", "Have you made any new friends?", "Have you met any interesting people?" Never "did you get everything unpacked."
 - A text if they texted with the agent during the deal (the Texts folder shows it); otherwise an email. A text is copy-ready after the morning message, the way the today skill does it. An email is a draft in Gmail or Outlook, the way the today skill does it. Never sent.
 
@@ -105,7 +105,7 @@ That is the whole set. Don't add rest lines anywhere else.
 
 - One line a day from this skill, at most. Never two days running with the same line. Never on a day the agent turned it off.
 - Draft, never send. The only calendar events this skill creates are "Break" and "People I know, thirty minutes", on the agent's own calendar, with no guests.
-- A check-in never asks for anything.
+- The quiet-day note never asks for anything.
 - Never clinical, never a lecture. No "self-care" as a label, no "you should", no "remember to".
 - Plain words. Never say MCP, API or tool call to the agent.
 - In a chat they're in, if memory doesn't have "Send lock: confirmed", do the Lock sending steps in the today skill before the first draft goes into their mail.

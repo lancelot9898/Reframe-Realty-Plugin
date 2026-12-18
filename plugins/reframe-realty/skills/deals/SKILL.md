@@ -166,8 +166,8 @@ If you can't reach it (the tool isn't there, or a read fails twice), give the bo
 | listed | `YYYY-MM-DD` for a listing, or null. |
 | nextWhat, nextDate | The next step in a few words, and its date or null. |
 | openRequired | The count of required checklist items not accepted, from `rezen_checklist`, or null. |
-| client check-in | 0 to 5: the last client check-in passed, from memory. |
-| client check-inDue | 1 to 5 when a client check-in has landed and not been passed, else 0. |
+| checkpoint | 0 to 5: the last client check-in passed, from memory. Older memory lines say "checkpoint" for the same thing. |
+| checkpointDue | 1 to 5 when a client check-in has landed and not been passed, else 0. |
 | stretch | The steps between here and the next client check-in, with their marks (The stretch, below). The deal, new-client, under-contract and check-in skills write it, and the wrong skill corrects what an agent says is wrong. A board run carries it as it is: never clear it, never rebuild it here. |
 | health | `late`, `watch` or `ok`, by the rules in step 4. |
 | lastTouch | `YYYY-MM-DD` of the last email, text, meeting or showing, or null. |
