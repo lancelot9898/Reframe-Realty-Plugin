@@ -225,11 +225,11 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
   function byTouch(a,b){ return String(a.lastTouch||"0000").localeCompare(String(b.lastTouch||"0000")); }
 
   function dots(d){
-    var w=el("div","cps"); w.appendChild(el("span","lbl","Checkpoints"));
+    var w=el("div","cps"); w.appendChild(el("span","lbl","Client check-ins"));
     var passed=Number(d.checkpoint||0), due=Number(d.checkpointDue||0);
     for(var i=1;i<=5;i++){
       var c=el("div","cp"+(i<=passed?" on":"")+(i===due&&i>passed?" due":""));
-      c.title=CP_LONG[i-1]+(i<=passed?": passed":(i===due?": due now, say 'checkpoint'":""));
+      c.title=CP_LONG[i-1]+(i<=passed?": passed":(i===due?": due now, say 'client check-in'":""));
       c.appendChild(el("i")); c.appendChild(el("span",null,CP_NAMES[i-1]));
       w.appendChild(c);
     }
